@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo">CN</div>
+        <div class="brand-text">
+          <h1>Admin Dashboard</h1>
+          <p>Static demo (No database)</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="btn ghost small">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="grid-2">
+      <div class="card">
+        <h3>Create Notice</h3>
+        <input type="text" placeholder="Notice title">
+        <textarea placeholder="Notice description"></textarea>
+        <button class="btn primary full">Post Notice</button>
+      </div>
+
+      <div class="card">
+        <h3>Create Event</h3>
+        <input type="text" placeholder="Event name">
+        <input type="date">
+        <select>
+          <option>I Year</option>
+          <option>II Year</option>
+          <option>III Year</option>
+          <option>IV Year</option>
+        </select>
+        <textarea placeholder="Event description"></textarea>
+        <button class="btn primary full">Create Event</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
